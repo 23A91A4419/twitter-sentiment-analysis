@@ -1,0 +1,43 @@
+# ===============================
+# Python cache & compiled files
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ===============================
+# Virtual environments
+# ===============================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ===============================
+# IDE / Editor files
+# ===============================
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===============================
+# OS files
+# ===============================
+.DS_Store
+
+# ===============================
+# ML artifacts (DO NOT COMMIT)
+# ===============================
+model_output/
+results/
+
+# ===============================
+# Raw / intermediate data
+# ===============================
+data/raw/
+data/processed/
