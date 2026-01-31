@@ -1,0 +1,11 @@
+datasets
+pandas
+transformers
+accelerate
+scikit-learn
+fastapi
+uvicorn
+streamlit
+python-multipart
+requests
+torch
